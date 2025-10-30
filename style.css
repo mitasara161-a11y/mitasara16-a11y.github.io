@@ -1,0 +1,212 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #fff6fa, #f6efff);
+  color: #3a3a3a;
+  overflow-x: hidden;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes floaty {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ===== CABECERA ===== */
+header {
+  background: linear-gradient(135deg, #ff9acb, #c38bff);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom: 5px solid rgba(255,255,255,0.5);
+  box-shadow: 0 4px 25px rgba(190, 120, 255, 0.3);
+  animation: floaty 6s ease-in-out infinite;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ===== MENÚ ===== */
+nav {
+  display: flex;
+  justify-content: center;
+  background: white;
+  border-bottom: 2px solid #f3d4ff;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  text-decoration: none;
+  color: #a25fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background: #f5e0ff;
+  color: #8a3ee9;
+  transform: scale(1.05);
+}
+
+/* ===== CONTENIDO ===== */
+main {
+  max-width: 1100px;
+  margin: 50px auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  padding: 0 20px;
+}
+
+.card {
+  background: white;
+  border: 2px solid #f1dbff;
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #a25fff;
+  margin-bottom: 10px;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.perfil {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffa8dc, #b78bff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+  box-shadow: 0 0 15px rgba(255, 130, 200, 0.4);
+  border: 3px solid white;
+  animation: floaty 5s ease-in-out infinite;
+}
+
+/* ===== LISTAS ===== */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f8ecff;
+  margin: 8px 0;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #e4c8ff;
+  color: #6a3bc6;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: #f1dbff;
+  transform: scale(1.03);
+}
+
+/* ===== SELECT ===== */
+select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 2px solid #e4c8ff;
+  background: white;
+  color: #6a3bc6;
+  margin-top: 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+select:hover {
+  background: #f5e8ff;
+}
+
+/* ===== BOTONES ===== */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #c38bff, #ff9acb);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(200, 120, 255, 0.4);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 25px rgba(255, 150, 200, 0.6);
+  background: linear-gradient(135deg, #ff9acb, #c38bff);
+}
+
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #b76eff, #ff7eb8);
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+  background: linear-gradient(90deg, #c38bff, #ff9acb);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  border-top: 5px solid rgba(255,255,255,0.4);
+  margin-top: 50px;
+  font-weight: 500;
+  box-shadow: 0 -3px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  main { grid-template-columns: 1fr; }
+}
